@@ -1,5 +1,5 @@
 // https://codeforces.com/problemset/problem/1516/C
-// 1600
+// 1700
 // 构造 + 0-1 背包
 
 // 令 sum 为 a 数组的和，如果 sum 为奇数，则不可能划分，不需要删除数
