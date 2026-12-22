@@ -1,5 +1,5 @@
 // https://codeforces.com/problemset/problem/1325/D
-// 1600
+// 1700
 // 构造
 
 // 由于异或同一个数两次会消除，因此考虑构造
