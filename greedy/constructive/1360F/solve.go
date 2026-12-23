@@ -1,5 +1,5 @@
 // https://codeforces.com/contest/1360/problem/F
-// 1800
+// 1700
 // 构造
 
 // 注意到 n 和 m 非常小，因此大概率是一种枚举而不是贪心
